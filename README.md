@@ -74,6 +74,34 @@ Evidência de Acesso:
 <img width="855" height="390" alt="smb2" src="https://github.com/user-attachments/assets/aaa4475d-60a5-42b5-9fcf-b1084a5019e1" />
 
 
+## Medidas de Mitigação
+
+1 - Uso de criptografia e protocolos seguros:   
+
+Migrar para SFTP (SSH File Transfer Protocol): Utiliza uma única conexão criptografada via SSH (porta 22),
+facilitando a configuração de firewall e protegendo credenciais e dados.  
+Desativar o acesso anônimo: Bloqueie o login de usuários anonymous ou ftp para impedir que qualquer pessoa   
+acesse ou envie arquivos sem autenticação.  
+
+2 -  Segurança da aplicação e acessos e proteção de infraestrutura e tráfego:  
+
+Rate limiting e gestão de bots: limitar a taxa de requisições por IP ou usuário e bloquear bots maliciosos que  
+tentam sobrecarregar rotas ou forçar senhas.  
+Autenticação forte e privilégio mínimo: exigir senhas fortes, autenticação multifator (MFA) e dar a usuários
+e sistemas apenas as permissões estritamente necessárias.  
+  
+3 - Configurações do protocolo e segurança de rede e firewal.    
+
+Desative o SMBv1, ative a criptografia SMB: No SMBv3, habilite a criptografia de ponta a ponta para proteger os dados  
+em trânsito contra interceptação na rede local. Segmente a rede: Isole servidores críticos e estações de trabalho  
+usando VLANs. Restrinja o tráfego SMB interno
+
+## Conclusão:  
+
+Apesar de parecer simples ou básico: A atividade é fonte de muito aprendizado e é também uma experiência prática   
+válida de participação.  
+
+
 
 
 
