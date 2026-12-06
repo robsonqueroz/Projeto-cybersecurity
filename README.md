@@ -43,7 +43,37 @@ de acesso por força bruta.
 Primeiro teste de acesso ao FTP.  
 Foi encontrado um resultado positivo. 
 
-<img width="1318" height="521" alt="saida medusa" src="https://github.com/user-attachments/assets/dfdde231-32d5-4472-8d82-b8a76c16e4f5" />
+<img width="1318" height="521" alt="saida medusa" src="https://github.com/user-attachments/assets/dfdde231-32d5-4472-8d82-b8a76c16e4f5" /> 
+
+Evidência de Acesso:
+
+<img width="708" height="522" alt="acesso ftp" src="https://github.com/user-attachments/assets/af91c861-1863-45aa-82bb-238e85f203dd" />
+
+
+5 - Próximo teste realizado com o endereço web dvwalogin.php.  
+Testei com o Medusa porém todos os resultados deram mensagem de sucesso:  
+
+<img width="1279" height="785" alt="medusa list" src="https://github.com/user-attachments/assets/2ea0c372-5e17-45cc-ac46-8be04bd28c5f" />
+
+6 - Para encontrar o usuário e senha testei outra ferramenta explorada no curso a Hydra.  
+Desta vez ficou claro qual o usuário e senha a serem utilizados no teste:
+
+<img width="1112" height="238" alt="dvwa" src="https://github.com/user-attachments/assets/a207ebdf-bbb2-4adc-b8a9-08b95a443c4f" />
+
+Evidência de Acesso:
+
+<img width="1920" height="857" alt="image" src="https://github.com/user-attachments/assets/45601c6b-ea24-4a94-9b8d-69783dd3b054" />
+
+
+7 - Para finalizar os teste foi realizado a verificação no serviço smb.  
+
+<img width="1301" height="701" alt="smb" src="https://github.com/user-attachments/assets/2dff56ec-3c00-4d89-b3f0-a163e3d30929" />
+
+Evidência de Acesso:  
+
+<img width="855" height="390" alt="smb2" src="https://github.com/user-attachments/assets/aaa4475d-60a5-42b5-9fcf-b1084a5019e1" />
+
+
 
 
 
