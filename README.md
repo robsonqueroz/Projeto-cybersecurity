@@ -38,6 +38,16 @@ e foi preciso incluir o parametro (noapic) na linha de kernel no momento do boot
 de acesso por força bruta.
 
 <img width="663" height="600" alt="listas" src="https://github.com/user-attachments/assets/694a1a16-725e-48ef-a333-4a94f7cfd4be" />
+
+4 - Na sequencia houve a utilização da ferramenta Medusa com a listas criadas.  
+Para iniciar os testes começamos pelo acesso FTP.  
+Foi encontrado um resultado positivo: user msfadim e senha msfadim    
+
+<img width="1318" height="521" alt="saida medusa" src="https://github.com/user-attachments/assets/dfdde231-32d5-4472-8d82-b8a76c16e4f5" />
+
+
+
+
   
 
 
