@@ -1,6 +1,6 @@
-# Projeto-cybersecurity
+# Projeto-Cybersecurity
 
-Desafio de invasão utilizando kali linux e ferramentas de atividades hacker
+Desafio de invasão utilizando Virtual Box, Metasploited 2, Kali Linux e suas ferramentas  
 
 ## Atividades
 
