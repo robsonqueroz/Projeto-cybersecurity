@@ -15,4 +15,6 @@ Documentação do processo
 Proposiçao de medidas de mitigação  
 Utilizar o GitHub  
 
+# Entrega  
 
+<img width="1763" height="804" alt="vms" src="https://github.com/user-attachments/assets/fa5be972-8117-4134-9e42-783218fe28b5" />
